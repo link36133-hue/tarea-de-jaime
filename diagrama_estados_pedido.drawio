@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="VqCcgPuODr_etI1j5tqw" name="Página-1">
+    <mxGraphModel dx="1053" dy="582" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;" value="Diagrama de Estados --- Pedido" vertex="1">
+          <mxGeometry height="30" width="340" x="150" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;aspect=fixed;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="295" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="carrito" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" value="En carrito" vertex="1">
+          <mxGeometry height="50" width="210" x="205" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="stock" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=13;" value="Comprobando stock" vertex="1">
+          <mxGeometry height="50" width="260" x="180" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_stock" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=12;" value="¿Hay stock?" vertex="1">
+          <mxGeometry height="70" width="170" x="225" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="confirmado" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" value="Confirmado" vertex="1">
+          <mxGeometry height="50" width="210" x="205" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="pago" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" value="Pendiente de pago" vertex="1">
+          <mxGeometry height="50" width="250" x="185" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="dec_pago" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=12;" value="¿Pago OK?" vertex="1">
+          <mxGeometry height="70" width="170" x="225" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="preparacion" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" value="En preparación" vertex="1">
+          <mxGeometry height="50" width="220" x="200" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="enviado" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" value="Enviado" vertex="1">
+          <mxGeometry height="50" width="200" x="210" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="entregado" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" value="Entregado" vertex="1">
+          <mxGeometry height="50" width="200" x="210" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="cancelado" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=13;" value="Cancelado" vertex="1">
+          <mxGeometry height="50" width="200" x="560" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="end2" parent="1" style="ellipse;aspect=fixed;fillColor=#000000;strokeColor=#000000;double=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="645" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;" target="carrito">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="carrito" style="edgeStyle=orthogonalEdgeStyle;" target="stock" value="comprobar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="stock" style="edgeStyle=orthogonalEdgeStyle;" target="dec_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="dec_stock" style="edgeStyle=orthogonalEdgeStyle;" target="confirmado" value="sí">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="dec_stock" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="cancelado" value="no (sin stock)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="confirmado" style="edgeStyle=orthogonalEdgeStyle;" target="pago" value="confirmar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="confirmado" style="edgeStyle=orthogonalEdgeStyle;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="cancelado" value="cliente cancela">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="pago" style="edgeStyle=orthogonalEdgeStyle;" target="dec_pago">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8b" edge="1" parent="1" source="pago" style="edgeStyle=orthogonalEdgeStyle;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="cancelado" value="cliente cancela">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="dec_pago" style="edgeStyle=orthogonalEdgeStyle;" target="preparacion" value="sí">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="dec_pago" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="cancelado" value="no (pago fallido)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="preparacion" style="edgeStyle=orthogonalEdgeStyle;" target="enviado" value="preparación completa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="preparacion" style="edgeStyle=orthogonalEdgeStyle;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="cancelado" value="cliente cancela">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="enviado" style="edgeStyle=orthogonalEdgeStyle;" target="entregado" value="entregar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="entregado" style="edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="985" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="cancelado" style="edgeStyle=orthogonalEdgeStyle;" target="end2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GVJTJTZ_K37rK75Xf2ZB-1" parent="1" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="295" y="980" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
